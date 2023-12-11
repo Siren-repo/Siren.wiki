@@ -1,8 +1,3 @@
-# 🤝 Convention
-
-
-
-
 
 <h2>Code Convention</h2>
 <p><code>Google Java Format 사용</code></p>
